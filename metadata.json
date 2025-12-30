@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vohuman Cafe - Iconic Irani Cafe",
+  "description": "An authentic, bold, and mobile-first legacy website for Pune's legendary Vohuman Cafe. Featuring a strict black & white theme, honest menu, and heritage stories.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
